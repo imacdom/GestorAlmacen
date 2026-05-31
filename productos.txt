@@ -1,0 +1,12 @@
+=== INFORME DE INVENTARIO ===
+CATEGORÍA: AGRICULRURA
+[103] Semilla Calabaza Stock: 15 PVP: 1.75
+[106] 500ml Insecticida Stock: 9 PVP: 16.2
+[107] 1 kg Abono Stock: 23 PVP: 20.0
+CATEGORÍA: ELECTRODOMÉSTICOS
+[102] Microondas Stock: 10 PVP: 44.5
+[105] Aspiradora Stock: 8 PVP: 55.0
+CATEGORÍA: ROPA
+[101] Pantalones Stock: 23 PVP: 13.1
+[104] Chaleco obra Stock: 32 PVP: 9.99
+TOTAL DE PRODUCTOS: 7 VALOR TOTAL DE STOCK: 160.54
